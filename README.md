@@ -53,6 +53,10 @@ More context lives in the [project write-ups](https://marco-ryota.com/projects) 
   <img src="https://img.shields.io/badge/Learning_Rust-EF3340?style=flat-square&amp;logo=rust&amp;logoColor=08090B" alt="Currently learning Rust" />
 </p>
 
+<p>
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=RyotaMarco&amp;layout=compact&amp;langs_count=8&amp;hide_border=true&amp;bg_color=111216&amp;title_color=EF3340&amp;text_color=F3F0EB" alt="Most used languages" />
+</p>
+
 <details>
 <summary><strong>A little more of the stack</strong></summary>
 
