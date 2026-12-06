@@ -54,7 +54,7 @@ More context lives in the [project write-ups](https://marco-ryota.com/projects) 
 </p>
 
 <p>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=RyotaMarco&amp;layout=compact&amp;langs_count=8&amp;hide_border=true&amp;bg_color=111216&amp;title_color=EF3340&amp;text_color=F3F0EB" alt="Most used languages" />
+  <img src="./assets/top-languages.svg" alt="Most used languages" />
 </p>
 
 <details>
